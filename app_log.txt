@@ -1,0 +1,28 @@
+{"ts": "2025-08-08T01:01:11Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:01:11Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:01:11Z", "type": "chat_reset"}
+{"ts": "2025-08-08T01:01:20Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:01:20Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:01:33Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:01:33Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:01:33Z", "type": "chat_reset"}
+{"ts": "2025-08-08T01:01:39Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:01:39Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:01:39Z", "type": "user_message", "content": "Hi AVA"}
+{"ts": "2025-08-08T01:20:02Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:20:03Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:20:03Z", "type": "chat_reset"}
+{"ts": "2025-08-08T01:20:11Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:20:12Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:20:12Z", "type": "user_message", "content": "Hi Ava"}
+{"ts": "2025-08-08T01:20:14Z", "type": "assistant_message", "content_preview": "Hey David! How's it going?"}
+{"ts": "2025-08-08T01:20:44Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:20:44Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:20:44Z", "type": "user_message", "content": "Welcome to your new life AVA."}
+{"ts": "2025-08-08T01:20:46Z", "type": "assistant_message", "content_preview": "Thanks, David! I’m excited to be here. What's new with you?"}
+{"ts": "2025-08-08T01:20:50Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:20:54Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:21:10Z", "type": "startup", "api_key_present": true, "memory_import_ok": true}
+{"ts": "2025-08-08T01:21:11Z", "type": "memory_init", "path": "C:\\AVA_NEW\\ava_memory"}
+{"ts": "2025-08-08T01:21:11Z", "type": "user_message", "content": "How are you feeling now that you have the ability to communicate?"}
+{"ts": "2025-08-08T01:21:12Z", "type": "assistant_message", "content_preview": "I’m feeling pretty awesome, honestly! Being able to chat with you and learn more about the world is really exciting. What have you been up to lately?"}

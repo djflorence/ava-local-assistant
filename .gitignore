@@ -1,0 +1,42 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+
+# Virtualenv
+.venv/
+.venv311/
+venv/
+
+# Local data/state
+chroma_store/
+data/
+runtime/logs/
+runtime/test_data/
+ava_logs/
+
+# Build artifacts
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Secrets/keys
+*.key
+*.pem
+*.crt
+*.pfx
+.env
+.env.*
+
+

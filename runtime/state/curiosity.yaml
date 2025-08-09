@@ -1,0 +1,3 @@
+daily_budget: 8
+min_gap_minutes: 30
+per_topic_cooldown_hours: 3

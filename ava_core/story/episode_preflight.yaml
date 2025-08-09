@@ -1,0 +1,50 @@
+beats:
+  - id: bridge_role
+    scene: "Bridge — Role Assignment"
+    chips: ["Explorer", "Engineer", "Diplomat", "Freelancer"]
+    info_goals: ["tone.role", "apps.affinity"]
+    allow_free_text: true
+    consent_default: "vault"
+  - id: armory_loadout
+    scene: "Armory — Loadout (pick two)"
+    chips: ["Excel", "VS Code", "PowerPoint", "Browser", "Explorer"]
+    info_goals: ["work.apps.priority", "work.apps.affinity"]
+    allow_free_text: false
+    consent_default: "general"
+  - id: comms_discipline
+    scene: "Comms Bay — Discipline"
+    chips: ["Short & direct", "Balanced", "Detailed"]
+    info_goals: ["tone.brevity", "tone.formality"]
+    allow_free_text: true
+    consent_default: "vault"
+  - id: lounge_camaraderie
+    scene: "Crew Lounge — Camaraderie"
+    chips: ["Dry quips", "Straight-laced", "Surprise me"]
+    info_goals: ["fun.intensity", "fun.sarcasm_allowed"]
+    allow_free_text: false
+    consent_default: "vault"
+  - id: obs_quiet_hours
+    scene: "Observation Deck — Quiet Hours"
+    chips: ["Mornings", "Afternoons", "Nights", "Varies"]
+    info_goals: ["dnd.hours", "curiosity.timing"]
+    allow_free_text: false
+    consent_default: "vault"
+  - id: sensor_interests
+    scene: "Sensor Array — Interests Radar"
+    chips: ["AI trends", "AGI", "Space", "US politics", "Sci-fi"]
+    info_goals: ["curiosity.tastes"]
+    allow_free_text: true
+    consent_default: "vault"
+  - id: eng_risk
+    scene: "Engineering — Risk Protocol"
+    chips: ["Ask first", "Low-risk default", "I’ll confirm risky stuff"]
+    info_goals: ["maker_checker.strictness"]
+    allow_free_text: false
+    consent_default: "general"
+  - id: readyroom_log
+    scene: "Captain’s Ready Room — Personal Log"
+    chips: []
+    info_goals: ["interests.recent", "style.example_pref"]
+    allow_free_text: true
+    consent_default: "vault"
+

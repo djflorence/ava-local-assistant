@@ -1,0 +1,27 @@
+
+---
+
+# `C:\AVA_NEW\CHANGELOG.md`  _(v2025.08.07-1)_
+```markdown
+# CHANGELOG
+
+## 2025-08-07 — v3.1.0
+- Added oversight & protections to app:
+  - Startup service logging
+  - Action & error logs to files
+  - Backup snapshot & rollback support
+  - Session recap generator
+  - Feature toggles & Audit mode
+- Added project docs: Build Rules, Tech Docs, Checklist, updated Changelog
+
+## 2025-08-07 — v3.0.0
+- Persistent memory via ChromaDB PersistentClient
+- Recall depth control, memory toggle
+- Fail-safe degradation
+- `memory_test.py` verification script
+
+## 2025-08-07 — v2.0.0
+- Persona-enabled chat with sidebar editing, temperature control
+
+## 2025-08-07 — v1.0.0
+- Minimal Streamlit GPT-4o chat with session history

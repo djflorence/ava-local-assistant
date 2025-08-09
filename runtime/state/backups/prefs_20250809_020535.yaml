@@ -1,0 +1,17 @@
+onboarding:
+  enable: true
+  theme: sci-fi
+  episode_length: 8
+  private_mode: true
+  banter_level: medium
+  vault_encryption: false
+  allow_open_ended: true
+tone_profile:
+  base: friendly
+  formality: neutral
+fun:
+  FUN_ENABLE: true
+curiosity:
+  daily_budget: 8
+  min_gap_minutes: 30
+  per_topic_cooldown_hours: 3

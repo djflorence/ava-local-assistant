@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "greet": {
+      "text": "Hello, David! How can I help you today?",
+      "skill": null
+    },
+    "remind": {
+      "text": "Don't forget your 3 PM meeting!",
+      "skill": null
+    },
+    "status": {
+      "text": "Reporting system status…",
+      "skill": "status"
+    }
+  },
+  "fallback_text": "I'm not sure what to do with that yet. Try /decide greet or /decide status."
+}
+
+

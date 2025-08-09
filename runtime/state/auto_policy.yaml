@@ -1,0 +1,83 @@
+objectives:
+  weights:
+    self_awareness: 0.25
+    memory: 0.25
+    skills: 0.20
+    tone_emotion: 0.15
+    continuity: 0.10
+    latency: 0.05
+  minimums:
+    self_awareness_overall: 0.35
+    memory_hit_rate: 0.85
+    skills_pass_rate: 0.95
+    tone_alignment: 0.80
+    continuity_score: 0.30
+    latency_p80_ms: 4000
+
+north_star:
+  autonomy: true
+  curiosity: true
+  self_improvement: true
+  bond: true
+
+allowed_knobs:
+  prefs:
+    - conversation.identity_preface_for_self_queries
+    - tone_profile.lock_base_for_thread
+    - tone_profile.max_accents
+    - tone_profile.intensity_step_max
+    - curiosity.daily_budget
+    - curiosity.relevance_threshold
+    - news.min_sources_politics
+    - voice.chunked_tts
+  toggles:
+    - enforce_news_citations
+    - enable_url_fetcher
+
+apply_policy:
+  improvement_threshold: 0.02
+  per_objective_non_regression: true
+  rollback_on_net_worse: true
+  max_changes_per_run: 2
+  allow_microedits: true
+  microedits_allowlist:
+    - retrieval_k
+    - identity_markers
+
+runtime_controls:
+  kill_switch: false
+  quiet_hours:
+    enabled: true
+    window_local: ["23:30", "06:30"]
+  load_guard:
+    skip_on_battery: true
+    cpu_percent_cap: 85
+    ram_percent_cap: 90
+
+model_pins:
+  llm_model: gpt-4o
+  tts_model: tts-1-hd
+  tts_voice: nova
+  stt_model: whisper-1
+
+budgets:
+  openai_daily_usd_cap: 25
+  rpm_cap: 120
+
+alerts:
+  enabled: true
+  channel: toast
+  on_events: ["smoke_fail", "e2e_regress", "crash_loop"]
+
+snapshots:
+  external_clone_interval_min: 10
+  retention_hours: 24
+
+rollout:
+  canary_feature_flags: true
+  canary_percent: 100
+  tone_dashboard:
+    canary: true
+    enabled: true
+
+

@@ -1,0 +1,8 @@
+version: 1
+priority_order: [CLARIFIER, EXEC_ANSWER]
+rules:
+  - id: need_clarifier
+    if: ['ctx.flags.clarifier == true']
+    choose: CLARIFIER
+  - id: default
+    choose: EXEC_ANSWER

@@ -1,0 +1,8 @@
+{
+  "enabled": {
+    "memory": true,
+    "profile": true,
+    "calc": true,
+    "todo": true
+  }
+}

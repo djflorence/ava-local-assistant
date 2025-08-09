@@ -1,0 +1,40 @@
+---
+alwaysApply: true
+---
+Working rules I’ll follow in Cursor (effective immediately)
+Evidence-first
+Don’t assume. Never claim “working” without concrete proof (HTTP 200, visible UI control, real LLM reply).
+Read actual model responses and logs before concluding success/failure.
+Show exact lines or HTTP codes when reporting status.
+Terminal discipline
+Always use the venv: .\.venv311\Scripts\python.exe …
+After starting Streamlit: verify with HTTP 200 (Invoke-WebRequest), and netstat shows LISTENING on the port.
+On failure: tail ava_logs\run.log and quote errors; fix before proceeding.
+Streamlit app checks
+st.set_page_config at top; session_state keys set before use.
+If port busy, auto-fallback to next free port; print the final URL.
+Provide /health route or simple HTTP ping check pathway.
+LLM verification
+Confirm OPENAI_API_KEY present. Display model in UI and run a ping (“Say ‘pong’”) and show the reply.
+Use client.chat.completions.create with explicit model (“gpt-4o”) and confirm in code/grep.
+Memory verification
+On app start, ensure Chroma client initializes; list collections.
+Test add→retrieve with a known string and show it in UI (Memory tab) before saying “memory works.”
+Skills routing
+Use SkillManager.dispatch(text) only. For unknown/disabled commands, surface clear feedback.
+After skill run, display result and log any exceptions with short trace.
+Change protocol
+Make one small change at a time; then run a smoke test: start app → HTTP 200 → /calc works → normal chat returns a reply.
+If failure, revert last change or isolate via a minimal test script.
+Timeboxing and rabbit-hole prevention
+If stuck >10 minutes: create a minimal reproducible example, list top 3 hypotheses, test them in order.
+Prefer simplest path first; defer enhancements until baseline passes smoke checks.
+Reporting
+Use concise updates: “Action → Result (code/log) → Next”.
+Paste exact error snippets or status codes; avoid generic statements.
+Completion criteria (per task)
+Start app: confirmed HTTP 200 on chosen port.
+Chat: visible chat box; user sends message; assistant replies; logs clean.
+Memory: add+retrieve verified with visible result.
+Skills: /calc returns numeric result; /profile show prints JSON; errors handled.
+

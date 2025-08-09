@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0",
+  "captured_at": "YYYY-MM-DDTHH:MM:SSZ",
+  "source": "snapshot_before_story",
+  "tone": {
+    "brevity": "short|balanced|long",
+    "formality": "casual|neutral|formal"
+  },
+  "fun": {
+    "intensity": 0,
+    "sarcasm_allowed": false
+  },
+  "style_fp": {
+    "emoji_tolerance": "none|low|med",
+    "snark_tolerance": "off|low|med",
+    "example_pref": "rare|sometimes|yes",
+    "avg_sentence_len": 12.0
+  },
+  "curiosity": {
+    "tastes": {
+      "ai_trends": 0.7,
+      "ai_news": 0.7,
+      "agi": 0.8,
+      "space_discoveries": 0.6,
+      "us_politics": 0.5,
+      "sci_fi": 0.8
+    },
+    "budget_per_day": 8,
+    "muted_topics": []
+  },
+  "dnd": {
+    "hours": "mornings|afternoons|nights|varies"
+  },
+  "maker_checker": {
+    "strictness": "ask_first|low_risk_default|confirm_risky"
+  },
+  "voice": {
+    "tldr_enabled": true,
+    "max_seconds": 6
+  },
+  "work": {
+    "apps": {
+      "priority": [
+        "excel",
+        "vscode",
+        "powerpoint",
+        "browser",
+        "explorer"
+      ]
+    }
+  },
+  "topics": {
+    "avoid": [],
+    "favorites": [
+      "agi",
+      "sci_fi"
+    ]
+  },
+  "vault": {
+    "encryption": false
+  },
+  "notes": "Optional: any extra remarks you want to remember."
+}

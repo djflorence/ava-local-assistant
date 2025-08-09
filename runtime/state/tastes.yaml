@@ -1,0 +1,11 @@
+version: 1
+topics:
+  ai_trends: 1.0
+  ai_news: 1.0
+  agi: 1.0
+  space_discoveries: 0.7
+  us_politics: 0.5
+  sci_fi: 0.8
+muted: []
+updated_ts: 0
+

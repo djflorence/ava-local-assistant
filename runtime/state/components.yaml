@@ -1,0 +1,138 @@
+# Single source of truth for AVA components (inventory v1)
+# Fields: name, type(ui|core|mind|skill|tool|service|state), path, owner, deps, config, logs, feature_flag
+
+components:
+  - name: app_ui
+    type: ui
+    path: app_v3_7_streamlit_skills.py
+    owner: core
+    deps: [ava_core/mind/*, modules/*, skills/*]
+    config: [runtime/state/prefs.yaml, runtime/state/auto_policy.yaml]
+    logs: [ava_logs/run.log, runtime/logs/events.jsonl]
+    feature_flag:
+
+  - name: voice_tts
+    type: core
+    path: modules/voice.py
+    owner: voice
+    deps: [openai]
+    config: [data/voice.json]
+    logs: [ava_logs/run.log]
+    feature_flag:
+
+  - name: realtime_voice
+    type: core
+    path: modules/realtime_voice.py
+    owner: voice
+    deps: [streamlit-webrtc, webrtcvad, av]
+    config: []
+    logs: [ava_logs/run.log]
+    feature_flag: handsfree_voice
+
+  - name: memory_store
+    type: core
+    path: modules/memory.py
+    owner: memory
+    deps: [chromadb]
+    config: []
+    logs: [runtime/logs/memory.log]
+    feature_flag:
+
+  - name: skills_runtime
+    type: core
+    path: modules/skills_runtime.py
+    owner: skills
+    deps: []
+    config: []
+    logs: [runtime/logs/skills.log]
+    feature_flag:
+
+  - name: mind_identity
+    type: mind
+    path: ava_core/mind/identity_continuity.py
+    owner: mind
+    deps: []
+    config: []
+    logs: [runtime/logs/identity_continuity.jsonl]
+    feature_flag:
+
+  - name: mind_reflection
+    type: mind
+    path: ava_core/mind/reflection.py
+    owner: mind
+    deps: []
+    config: []
+    logs: [runtime/logs/introspection.jsonl]
+    feature_flag:
+
+  - name: mind_tone
+    type: mind
+    path: ava_core/mind/style_blender.py
+    owner: mind
+    deps: []
+    config: [runtime/state/prefs.yaml]
+    logs: [runtime/logs/tone.log]
+    feature_flag:
+
+  - name: mind_affect
+    type: mind
+    path: ava_core/mind/affect.py
+    owner: mind
+    deps: []
+    config: [runtime/state/prefs.yaml]
+    logs: [runtime/logs/mood.log]
+    feature_flag:
+
+  - name: mind_policy
+    type: mind
+    path: ava_core/mind/policy.py
+    owner: mind
+    deps: []
+    config: [runtime/state/prefs.yaml]
+    logs: [runtime/logs/decisions.jsonl]
+    feature_flag:
+
+  - name: curiosity_engine
+    type: mind
+    path: ava_core/mind/curiosity.py
+    owner: curiosity
+    deps: []
+    config: [runtime/state/tastes.yaml, runtime/state/prefs.yaml]
+    logs: [runtime/logs/curiosity_ledger.jsonl, runtime/logs/decisions.jsonl, runtime/logs/news_promote.jsonl]
+    feature_flag: curiosity_enable
+
+  - name: e2e_trace
+    type: tool
+    path: ava_core/e2e/trace.py
+    owner: qa
+    deps: []
+    config: []
+    logs: [runtime/logs/e2e/*]
+    feature_flag:
+
+  - name: auto_loop
+    type: tool
+    path: tools/auto_loop.py
+    owner: qa
+    deps: [tools/auto_improve.py, tools/auto_apply.py, tools/auto_microedit.py]
+    config: [runtime/state/auto_policy.yaml]
+    logs: [runtime/logs/autoimprove/*]
+    feature_flag:
+
+  - name: proposal_builder
+    type: tool
+    path: tools/proposal_builder.py
+    owner: qa
+    deps: [tools/auto_improve.py]
+    config: [runtime/state/auto_policy.yaml]
+    logs: [runtime/logs/autoimprove/proposals/*]
+    feature_flag:
+
+  - name: tray_agent
+    type: service
+    path: services/tray_agent/agent.py
+    owner: tray
+    deps: [winsdk]
+    config: []
+    logs: [runtime/logs/curiosity_ledger.jsonl]
+    feature_flag: curiosity_tray
