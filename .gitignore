@@ -40,3 +40,4 @@ build/
 .env.*
 
 
+\n# Additional local state (do not track)\nava_memory/\ndata/audio/\ndata/capabilities.json\ndata/skills_state.json
