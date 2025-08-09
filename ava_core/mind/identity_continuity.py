@@ -1227,6 +1227,798 @@ _EVIDENCE_PATTERNS = [
     r"modules/voice\.py",
 
     r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
+
+    r"runtime/logs/mood\.log",
+
+    r"runtime/logs/identity_continuity\.jsonl",
+
+    r"runtime/logs/finalizer_trace\.jsonl",
+
+    r"runtime/logs/events\.jsonl",
+
+    r"runtime/logs/runner_audit\.jsonl",
+
+    r"ava_core/mind/style_blender\.py",
+
+    r"ava_core/mind/affect\.py",
+
+    r"ava_core/mind/policy\.py",
+
+    r"ava_core/mind/finalizer\.py",
+
+    r"modules/voice\.py",
+
+    r"runtime/state/prefs\.yaml",
 ]
 
 def _score_presence(text: str, patterns: List[str]) -> float:
