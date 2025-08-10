@@ -47,6 +47,22 @@
   - Mirrored events to `runtime/logs/decisions.jsonl`; added news caps ledger `runtime/logs/news_promote.jsonl`
   - Tray agent (`services/tray_agent/agent.py`) with winsdk toasts and overlay fallback; Debug panel with test ping, stats, ledger tail, tray controls, autostart task controls
 
+## 2025-08-09 — v3.7.2
+- Housekeeping & Maintenance
+  - Hardened nightly reflections merge: no tracebacks, safe append, auto-trim (`tools/nightly_reflection_merge.py`)
+  - New maintenance utility: `tools/log_maint.py` (ensure/trim/sanitize, audio prune)
+  - Scheduled daily maintenance task `AVA_Daily_Maintenance` (03:00) via wrapper `tools/run_maint.ps1`
+  - Audit now green (no missing logs; logs_scan ok); sanitized legacy WebRTC errors from logs
+- GitHub Integration
+  - Initialized repo and pushed: private `djflorence/ava-local-assistant`
+  - Cleaned history to remove large `ava_memory/` binaries; updated `.gitignore`
+  - Added README with quick start, structure, maintenance
+  - CI (GitHub Actions): Windows audit+smoke on PR/push; Linux fatal lint
+  - Nightly workflow: daily audit, components doc, test-data artifacts
+  - Security/Deps: CodeQL weekly; Dependabot weekly (pip + Actions)
+  - Repo hygiene: PR/Issue templates; CODEOWNERS; labels seeded (`voice`, `auto-loop`, `curiosity`)
+  - Branch protection: recommended settings documented (UI toggle)
+
 ## 2025-08-07 — v3.1.0
 - Added oversight & protections to app:
   - Startup service logging

@@ -49,7 +49,8 @@ This document is the single source of truth for the active local build.
 - Verify port: `Invoke-WebRequest -UseBasicParsing http://localhost:8517 | Select-Object -ExpandProperty StatusCode`
 - Logs: `ava_logs\run.log` (tail last 100 lines inside Debug tab or open file directly)
 - Rotating logs enabled (5MB x 7) with redaction filter; additional logs: `runtime/logs/*` (identity, tone, fun, introspection, decisions)
- - Curiosity: `runtime/logs/curiosity_ledger.jsonl` (events), `runtime/logs/decisions.jsonl` (mirrors), `runtime/logs/news_promote.jsonl` (caps); Debug tab shows daily counters, ledger tail, tray + autostart controls
+  - Curiosity: `runtime/logs/curiosity_ledger.jsonl` (events), `runtime/logs/decisions.jsonl` (mirrors), `runtime/logs/news_promote.jsonl` (caps); Debug tab shows daily counters, ledger tail, tray + autostart controls
+  - Maintenance: `tools/log_maint.py --ensure --trim --sanitize --prune-audio 7` (scheduled daily 03:00 via `AVA_Daily_Maintenance`)
 
 ### 4.2) Auto‑Improve Loop & Proposals (Continuous Optimization)
 - Loop cadence: Every 10 minutes (Windows Scheduled Task `AVA_AutoLoop_10min`)
@@ -63,6 +64,7 @@ This document is the single source of truth for the active local build.
   - Loop logs: `runtime/logs/autoimprove/loop_*.json`
   - Proposals: `runtime/logs/autoimprove/proposals/`
   - Summary: `runtime/logs/autoimprove/proposals/_SUMMARY.md`
+  - GitHub: CI uploads logs; nightly workflow uploads audit/components artifacts
 
 Guardrails
 - Full smoke gates before apply (app starts OK, LLM ping, memory add→retrieve, /calc OK, TTS synth OK)

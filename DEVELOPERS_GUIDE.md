@@ -28,6 +28,7 @@ Health check:
 (Invoke-WebRequest -UseBasicParsing http://localhost:8517).StatusCode  # expect 200
 ```
 Logs: `ava_logs\run.log`
+Maintenance: `tools/log_maint.py --ensure --trim --sanitize --prune-audio 7` (scheduled daily at 03:00)
 
 ## 3) Architecture (v3.x)
 - `app_v3_7_streamlit_skills.py`: main UI (tabs: Chat, Voice, Skills, Memory, Profile, Debug)
@@ -103,6 +104,7 @@ Manage in-app via Debug → Curiosity Pack panel.
 - Keep `PROJECT_DOCS.md` in sync (run steps, incidents)
 - If touching voice, include a short sample WAV + notes
 - Add log evidence (identity/tone/fun/decisions/introspection) when shipping reasoning or UX changes
+ - Push to GitHub; CI (Windows audit+smoke, Linux lint) must pass; nightly artifacts will attach audit outcomes
 
 ## 12) Continuous Optimization (Auto‑Improve)
 - Schedules (Windows Tasks):

@@ -38,6 +38,11 @@ AVA now runs a continuous, policy‑driven improvement loop:
 
 In short: AVA improves herself safely and continuously, with on‑disk evidence and clear controls. This reduces ops overhead and accelerates iteration without compromising stability.
 
+## DevOps & Governance (GitHub)
+- Private repo with CI (Windows audit/smoke; Linux lint), nightly audit artifacts, CodeQL, Dependabot
+- Branch protection (PR reviews + required checks) to preserve product stability
+- Automated proposals and allowlisted micro‑edits surfaced as pull requests for review
+
 ## Near‑Term Roadmap (4–6 weeks)
 1) Real‑time voice (hands‑free) — stabilize capture quality; remove feedback loops; add wake‑word
 2) Skills expansion — file ops, calendar, reminders, system control
