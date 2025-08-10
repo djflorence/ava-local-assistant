@@ -62,6 +62,7 @@
   - Security/Deps: CodeQL weekly; Dependabot weekly (pip + Actions)
   - Repo hygiene: PR/Issue templates; CODEOWNERS; labels seeded (`voice`, `auto-loop`, `curiosity`)
   - Branch protection: recommended settings documented (UI toggle)
+  - Agents: added Memory Gardener, Voice Health Monitor, Skills Watchdog, plus daily Agents Health workflow
 
 ## 2025-08-07 — v3.1.0
 - Added oversight & protections to app:

@@ -1,0 +1,39 @@
+name: Agents Health
+
+on:
+  schedule:
+    - cron: '30 6 * * *'  # daily before nightly
+  workflow_dispatch:
+
+jobs:
+  agents-health:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Cache pip
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/pip
+          key: ${{ runner.os }}-pip-${{ hashFiles('requirements.txt') }}
+          restore-keys: ${{ runner.os }}-pip-
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Run agents (memory, voice, skills)
+        run: |
+          python tools/agents_memory_gardener.py || echo "memory gardener nonzero"
+          python tools/agents_voice_health.py || echo "voice health nonzero"
+          python tools/agents_skills_watchdog.py || echo "skills watchdog nonzero"
+      - name: Upload agents logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: agents-logs
+          path: runtime/logs/agents/**/*
+          if-no-files-found: ignore
+

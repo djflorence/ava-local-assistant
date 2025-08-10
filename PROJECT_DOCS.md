@@ -51,6 +51,11 @@ This document is the single source of truth for the active local build.
 - Rotating logs enabled (5MB x 7) with redaction filter; additional logs: `runtime/logs/*` (identity, tone, fun, introspection, decisions)
   - Curiosity: `runtime/logs/curiosity_ledger.jsonl` (events), `runtime/logs/decisions.jsonl` (mirrors), `runtime/logs/news_promote.jsonl` (caps); Debug tab shows daily counters, ledger tail, tray + autostart controls
   - Maintenance: `tools/log_maint.py --ensure --trim --sanitize --prune-audio 7` (scheduled daily 03:00 via `AVA_Daily_Maintenance`)
+  - Agents (autonomous):
+    - Memory Gardener: `tools/agents_memory_gardener.py` → `runtime/logs/agents/memory_gardener.jsonl`
+    - Voice Health: `tools/agents_voice_health.py` → `runtime/logs/agents/voice_health.jsonl`
+    - Skills Watchdog: `tools/agents_skills_watchdog.py` → `runtime/logs/agents/skills_errors.jsonl` + `skills_watchdog.json`
+    - GitHub Actions workflow `agents.yml` runs these daily and uploads artifacts
 
 ### 4.2) Auto‑Improve Loop & Proposals (Continuous Optimization)
 - Loop cadence: Every 10 minutes (Windows Scheduled Task `AVA_AutoLoop_10min`)

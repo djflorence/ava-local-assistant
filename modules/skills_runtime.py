@@ -15,6 +15,7 @@ import importlib.util
 import json
 import sys
 import time
+import json
 from dataclasses import dataclass, asdict, field
 from pathlib import Path
 from types import ModuleType
@@ -352,6 +353,16 @@ def dispatch(text: str, registry: Dict[str, Any]) -> Dict[str, Any]:
     if err or mod is None:
         return {"ok": False, "reason": "import_error", "error": err}
 
+    def _append_skill_error(skill_key: str, error_type: str, error_message: str) -> None:
+        try:
+            agents_dir = Path("runtime/logs/agents"); agents_dir.mkdir(parents=True, exist_ok=True)
+            err_path = agents_dir / "skills_errors.jsonl"
+            row = {"ts": time.time(), "skill": skill_key, "error_type": error_type, "error_message": error_message}
+            with err_path.open("a", encoding="utf-8") as f:
+                f.write(json.dumps(row) + "\n")
+        except Exception:
+            pass
+
     def _run_with_retry(callable_fn, *args, **kwargs) -> Dict[str, Any]:
         attempts = 2
         last_exc: Optional[BaseException] = None
@@ -366,12 +377,18 @@ def dispatch(text: str, registry: Dict[str, Any]) -> Dict[str, Any]:
                 if i < attempts - 1:
                     time.sleep(0.15 * (i + 1))
                 else:
-                    return {
+                    res = {
                         "ok": False,
                         "reason": "skill_exception",
                         "error_type": type(e).__name__,
                         "error_message": str(e),
                     }
+                    # emit error row for watchdog agent
+                    try:
+                        _append_skill_error(target_key, res["error_type"], res["error_message"])  # type: ignore[name-defined]
+                    except Exception:
+                        pass
+                    return res
         # fallback (should not reach)
         return {"ok": False, "reason": "skill_exception", "error": str(last_exc) if last_exc else "unknown"}
 
