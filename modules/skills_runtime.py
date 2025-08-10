@@ -19,6 +19,7 @@ from dataclasses import dataclass, asdict, field
 from pathlib import Path
 from types import ModuleType
 from typing import Any, Dict, List, Optional, Tuple
+import time
 import logging
 
 # ---------- Paths ----------
@@ -351,17 +352,34 @@ def dispatch(text: str, registry: Dict[str, Any]) -> Dict[str, Any]:
     if err or mod is None:
         return {"ok": False, "reason": "import_error", "error": err}
 
+    def _run_with_retry(callable_fn, *args, **kwargs) -> Dict[str, Any]:
+        attempts = 2
+        last_exc: Optional[BaseException] = None
+        for i in range(attempts):
+            try:
+                out = callable_fn(*args, **kwargs)
+                if isinstance(out, dict):
+                    return out
+                return {"ok": True, "result": out}
+            except Exception as e:  # structured error
+                last_exc = e
+                if i < attempts - 1:
+                    time.sleep(0.15 * (i + 1))
+                else:
+                    return {
+                        "ok": False,
+                        "reason": "skill_exception",
+                        "error_type": type(e).__name__,
+                        "error_message": str(e),
+                    }
+        # fallback (should not reach)
+        return {"ok": False, "reason": "skill_exception", "error": str(last_exc) if last_exc else "unknown"}
+
     # 1) Module-level function entrypoints
     for fn_name in ("run", "handle", "handle_command", "dispatch"):
         fn = getattr(mod, fn_name, None)
         if callable(fn):
-            try:
-                out = fn(cmd, arg)
-                if isinstance(out, dict):
-                    return out
-                return {"ok": True, "result": out}
-            except Exception as e:
-                return {"ok": False, "reason": "skill_exception", "error": f"{type(e).__name__}: {e}"}
+            return _run_with_retry(fn, cmd, arg)
 
     # 2) Class-based Skill API (instantiate and call .run)
     SkillClass = getattr(mod, "Skill", None)
@@ -377,18 +395,13 @@ def dispatch(text: str, registry: Dict[str, Any]) -> Dict[str, Any]:
                 except Exception:
                     can = True
             if hasattr(inst, "run") and callable(getattr(inst, "run")):
-                res = inst.run(text_full, {"cmd": cmd, "arg": arg})
-                if isinstance(res, tuple) and len(res) == 2:
-                    reply, meta = res
-                    ok = bool(meta.get("ok", True)) if isinstance(meta, dict) else True
-                    return {"ok": ok, "result": reply, "skill": target_key, "meta": meta}
+                res = _run_with_retry(inst.run, text_full, {"cmd": cmd, "arg": arg})
                 if isinstance(res, dict):
-                    # assume proper shape
                     res.setdefault("skill", target_key)
                     return res
-                return {"ok": True, "result": res, "skill": target_key}
+                return res
         except Exception as e:
-            return {"ok": False, "reason": "skill_exception", "error": f"{type(e).__name__}: {e}"}
+            return {"ok": False, "reason": "skill_exception", "error_type": type(e).__name__, "error_message": str(e)}
 
     return {
         "ok": True,

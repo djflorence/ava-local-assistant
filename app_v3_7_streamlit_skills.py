@@ -213,6 +213,56 @@ from pathlib import Path
 from typing import Any, Dict, Optional, List, Tuple
 import streamlit as st
 from openai import OpenAI
+
+# --- Tone Dashboard (Sidebar toggle + optional charts) ---
+try:
+    td_expander = st.sidebar.expander("Tone Dashboard", expanded=False)
+    with td_expander:
+        st.checkbox(
+            "Enable tone dashboard (charts)",
+            key="tone_dash_on",
+            help="Shows recent tone selections and PAD/risk trends.",
+        )
+except Exception:
+    pass
+
+if st.session_state.get("tone_dash_on"):
+    try:
+        import json as _json
+        from pathlib import Path as _TP
+        tone_log_path = _TP("runtime/logs/tone.log")
+        if tone_log_path.exists():
+            rows = []
+            for _line in tone_log_path.read_text(encoding="utf-8", errors="ignore").splitlines()[-300:]:
+                try:
+                    rows.append(_json.loads(_line))
+                except Exception:
+                    continue
+            if rows:
+                st.subheader("Tone dashboard")
+                bases = [r.get("base") for r in rows if isinstance(r, dict)]
+                accents = [r.get("accent") for r in rows if isinstance(r, dict)]
+                intens = [r.get("intensity") for r in rows if isinstance(r, dict)]
+                base_counts = {b: bases.count(b) for b in sorted({x for x in bases if x})}
+                acc_counts = {a: accents.count(a) for a in sorted({x for x in accents if x})}
+                c1, c2, c3 = st.columns(3)
+                with c1:
+                    st.write("Base counts")
+                    for k, v in base_counts.items():
+                        st.text(f"{k}: {v}")
+                with c2:
+                    st.write("Accent counts")
+                    for k, v in acc_counts.items():
+                        st.text(f"{k}: {v}")
+                with c3:
+                    st.write("Intensity (last 20)")
+                    if intens:
+                        st.line_chart(intens[-20:])
+                st.caption("Source: runtime/logs/tone.log (latest 300 lines)")
+        else:
+            st.caption("No tone.log yet.")
+    except Exception as _e:
+        st.caption(f"Tone dashboard unavailable: {_e}")
 try:
     from ava_core.mind import compute_scores, IdentityContinuityLogger, ReflectionManager
     from ava_core.mind.self_model import load_anchors as load_self_anchors, stance_block
