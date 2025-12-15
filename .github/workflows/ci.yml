@@ -31,7 +31,7 @@ jobs:
         run: python tools/smoke_tests.py
       - name: Upload runtime logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: runtime-logs
           path: runtime/logs/**/*

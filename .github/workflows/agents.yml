@@ -31,7 +31,7 @@ jobs:
           python tools/agents_skills_watchdog.py || echo "skills watchdog nonzero"
       - name: Upload agents logs
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: agents-logs
           path: runtime/logs/agents/**/*
